@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MediSphere Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<button onclick="toggleDark()" class="dark-btn">🌙 Light/Dark</button>
+
+<div class="sidebar">
+    <a href="settings.html">Settings</a>
+
+<h2>MEDISPHERE</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="patient.html">Add Patient</a>
+<a href="history.html">History</a>
+<a href="mood.html">Mood Tracker</a>
+</div>
+
+<div class="main">
+<h1>Patient Dashboard</h1>
+
+<div class="cards" id="patientCards"></div>
+
+<div class="chart-box">
+<h3>Weekly Sugar Levels</h3>
+<canvas id="healthChart"></canvas>
+</div>
+</div>
+
+<script src="app.js"></script>
+<script>
+loadLatestPatient();
+
+new Chart(document.getElementById("healthChart"), {
+ type:"line",
+ data:{
+  labels:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+  datasets:[{label:"Sugar",data:[90,100,95,110,98,105,99]}]
+ }
+});
+</script>
+
+</body>
+</html>

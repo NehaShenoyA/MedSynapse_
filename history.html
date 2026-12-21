@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>History</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <a href="settings.html">Settings</a>
+
+<h2>MEDISPHERE</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="patient.html">Add Patient</a>
+<a href="history.html">History</a>
+<a href="mood.html">Mood Tracker</a>
+</div>
+
+<div class="main-full">
+<h1>Patient History</h1>
+
+<input id="search" placeholder="Search..." onkeyup="searchPatient()">
+<button onclick="exportCSV()">Export CSV</button>
+<button onclick="clearData()">Delete All</button>
+
+<table class="table" id="historyTable">
+<tr>
+<th>Name</th><th>Age</th><th>Gender</th><th>BP</th><th>Sugar</th><th>Oxygen</th>
+</tr>
+</table>
+</div>
+
+<script src="app.js"></script>
+<script>loadHistory();</script>
+</body>
+</html>

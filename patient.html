@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Patient</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <a href="settings.html">Settings</a>
+
+<h2>MEDISPHERE</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="patient.html">Add Patient</a>
+<a href="history.html">History</a>
+<a href="mood.html">Mood Tracker</a>
+</div>
+
+<div class="main-full">
+<h1>Add Patient</h1>
+
+<div class="form-box">
+<input id="pname" placeholder="Name">
+<input id="page" type="number" placeholder="Age">
+<select id="pgender">
+<option>Male</option>
+<option>Female</option>
+</select>
+<input id="pbp" placeholder="Blood Pressure 120/80">
+<input id="psugar" type="number" placeholder="Sugar Level">
+<input id="poxygen" type="number" placeholder="Oxygen Level">
+<button onclick="savePatient()">Save Patient</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
