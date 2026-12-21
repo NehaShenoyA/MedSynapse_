@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MediSphere Settings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>MEDISPHERE</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="patient.html">Add Patient</a>
+<a href="history.html">History</a>
+<a href="mood.html">Mood Tracker</a>
+<a href="settings.html">Settings</a>
+</div>
+
+<div class="main-full">
+<h1>⚙️ Settings</h1>
+
+<!-- ACCOUNT INFO -->
+<div class="form-box">
+<h3>👤 Account Information</h3>
+<input id="accName" placeholder="Full Name">
+<input id="accEmail" placeholder="Email">
+<button onclick="saveAccount()">Save Account</button>
+</div>
+
+<br>
+
+<!-- THEME SETTINGS -->
+<div class="form-box">
+<h3>🎨 Theme Settings</h3>
+<button onclick="setTheme('light')">Light Mode</button>
+<button onclick="setTheme('dark')">Dark Mode</button>
+</div>
+
+<br>
+
+<!-- APP PREFERENCES -->
+<div class="form-box">
+<h3>⚙️ App Preferences</h3>
+<label><input type="checkbox" id="notif"> Enable Notifications</label><br><br>
+<label><input type="checkbox" id="autoSave"> Auto Save Records</label><br><br>
+<button onclick="savePrefs()">Save Preferences</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+<script>loadSettings();</script>
+</body>
+</html>

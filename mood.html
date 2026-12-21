@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mood Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <a href="settings.html">Settings</a>
+
+<h2>MEDISPHERE</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="patient.html">Add Patient</a>
+<a href="history.html">History</a>
+<a href="mood.html">Mood Tracker</a>
+</div>
+
+<div class="main-full">
+<h1>Mood Tracker</h1>
+
+<div class="form-box">
+<select id="mood">
+<option>Happy</option>
+<option>Sad</option>
+<option>Angry</option>
+<option>Calm</option>
+</select>
+
+<input id="stress" type="range" min="1" max="10">
+<textarea id="note" placeholder="How do you feel?"></textarea>
+
+<button onclick="saveMood()">Save Mood</button>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
