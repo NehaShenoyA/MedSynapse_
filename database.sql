@@ -716,7 +716,7 @@ BEGIN
 END //
 
 DELIMITER ;
-
+SELECT * FROM users;
 SELECT * FROM Admin;
 
 SELECT * FROM Ambulance;
